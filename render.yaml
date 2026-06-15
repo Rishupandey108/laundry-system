@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: laundry-backend
+    env: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: MONGODB_URI
+        value: mongodb+srv://laundry_admin:laundry2026@cluster0.rb5iida.mongodb.net/laundry_db?appName=Cluster0
+      - key: JWT_SECRET
+        value: laundry_secret_jwt_key_2026
+      - key: NODE_ENV
+        value: production
